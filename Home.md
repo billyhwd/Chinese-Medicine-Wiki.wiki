@@ -7,5 +7,6 @@ Welcome to the Chinese-Medicine-Wiki wiki!
  - 相關治療方法：
 - 治療方法：
  - 藥物 或 針灸 或 其他：
- - 煎服法 或 治療經過 或 注意事項：
+ - 煎服法 或 注意事項：
+ - 治療機轉：
  - 相關病機：
