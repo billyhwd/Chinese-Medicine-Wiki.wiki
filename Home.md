@@ -11,3 +11,5 @@ Welcome to the Chinese-Medicine-Wiki wiki!
  - 煎服法 或 注意事項：
  - 治療機轉：
  - 相關病機：
+
+- ()內為同義詞
