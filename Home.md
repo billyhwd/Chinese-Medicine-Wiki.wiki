@@ -3,7 +3,7 @@ Welcome to the Chinese-Medicine-Wiki wiki!
 - 分 病機 治療方法
   - 病機：
     - 症狀 或 徵象：
-      - 辨證：
+      - 辨證：[症狀 或 徵象](網址)
     - 演變過程：
     - 相關治療方法：
 
